@@ -1,6 +1,6 @@
 # cursor-rules
 
-Example rules to help Cursor users build better with [LaunchDarkly](https://launchdarkly.com/).
+Example rules to help Cursor users build better with [LaunchDarkly](https://launchdarkly.com/?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=cursor_rules).
 
 This repo ships **Cursor project rules** as `.mdc` files. Each file is a small policy Cursor can apply when you work in Agent or Chat, so suggestions stay aligned with good flag and SDK patterns.
 
@@ -101,7 +101,7 @@ Use patterns that match your repo layout. Leave `globs` empty to rely on descrip
 ## References
 
 - Cursor **Rules** documentation: [https://docs.cursor.com/context/rules](https://docs.cursor.com/context/rules)
-- LaunchDarkly documentation: [https://docs.launchdarkly.com/](https://docs.launchdarkly.com/)
+- LaunchDarkly documentation: [https://launchdarkly.com/docs/home?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=cursor_rules](https://launchdarkly.com/docs/home?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=cursor_rules)
 
 ---
 
